@@ -1,0 +1,23 @@
+﻿Sequence,True Label,Predicted Label,Correct,Confidence
+0,jumping,walking,False,0.9127775430679321
+1,jumping,walking,False,0.6532157063484192
+2,jumping,jumping,True,0.6797640323638916
+3,jumping,jumping,True,0.6478773951530457
+4,jumping,jumping,True,0.9630823135375977
+5,lunge,lunge,True,0.9418260455131531
+6,lunge,lunge,True,0.8940171003341675
+7,lunge,lunge,True,0.7962813377380371
+8,lunge,lunge,True,0.7739101648330688
+9,lunge,lunge,True,0.8386183381080627
+10,lunge,lunge,True,0.8455889821052551
+11,lunge,lunge,True,0.6765385866165161
+12,lunge,lunge,True,0.826192319393158
+13,lunge,lunge,True,0.9573362469673157
+14,lunge,lunge,True,0.9771538972854614
+15,walking,walking,True,0.8417825698852539
+16,walking,walking,True,0.8515687584877014
+17,walking,walking,True,0.7752571702003479
+18,walking,walking,True,0.7619361877441406
+19,walking,walking,True,0.797532856464386
+20,walking,walking,True,0.5671924948692322
+21,walking,walking,True,0.5153036117553711

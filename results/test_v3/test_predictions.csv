@@ -1,0 +1,13 @@
+﻿Video,Sequence,Start Frame,End Frame,True Label,Predicted Label,Correct,Confidence
+jumping,0,32,61,jumping,jumping,True,0.8421688675880432
+lunge,0,0,29,lunge,jumping,False,0.49650776386260986
+lunge,1,15,44,lunge,jumping,False,0.7345795631408691
+lunge,2,30,59,lunge,jumping,False,0.7458652257919312
+lunge,3,45,74,lunge,walking,False,0.4797813296318054
+lunge,4,60,89,lunge,walking,False,0.5212215781211853
+lunge,5,75,104,lunge,lunge,True,0.36234989762306213
+lunge,6,90,119,lunge,walking,False,0.4399033188819885
+lunge,7,105,134,lunge,walking,False,0.5262851119041443
+lunge,8,120,149,lunge,walking,False,0.5029089450836182
+lunge,9,135,164,lunge,lunge,True,0.395444393157959
+walking,0,0,29,walking,walking,True,0.8324549198150635
