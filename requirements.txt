@@ -1,0 +1,28 @@
+# Human Action Recognition using MediaPipe Pose and MLP
+# Python 3.10
+# Install:  pip install -r requirements.txt
+
+# --- Deep learning -----------------------------------------------------------
+# Pin this to the version you trained with (check with: pip show torch),
+# e.g. torch==2.x.x
+torch==2.14.1+cpu
+
+# --- Pose estimation / video -------------------------------------------------
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+protobuf==4.25.3
+
+# --- Data / plotting ---------------------------------------------------------
+numpy<2
+pandas
+matplotlib
+
+# --- Utilities ---------------------------------------------------------------
+tqdm==4.67.1
+pytubefix==10.2.1
+
+# --- Optional: only for the course helper scripts, not for the pipeline -------
+# (scripts/p1_2_post_processing.py, utils/viser_test.py, scripts/ex2_mnist.py)
+# viser
+# yourdfpy
+# torchvision
